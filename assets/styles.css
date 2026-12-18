@@ -179,9 +179,25 @@ a:hover { color: var(--accent-ink); }
 
 /* ---------- Engagements ---------- */
 .engage__grid { display: grid; grid-template-columns: 1fr; gap: 1.5rem; margin-top: 2.5rem; }
-@media (min-width: 820px) { .engage__grid { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 720px) { .engage__grid { grid-template-columns: repeat(2, 1fr); } }
 .engage .svc__num { text-transform: uppercase; letter-spacing: 0.12em; }
 .engage__note { margin: 2rem 0 0; color: var(--muted); font-size: 0.97rem; max-width: var(--readw); }
+
+/* ---------- Starter offer ---------- */
+.starter__card {
+  display: grid; grid-template-columns: 1fr; gap: 2rem; margin-top: 2.5rem;
+  padding: 1.8rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg);
+}
+@media (min-width: 820px) { .starter__card { grid-template-columns: 1.3fr 1fr; gap: 3rem; } }
+.starter__card h3 { margin: 0 0 0.8rem; }
+.starter__card ul { margin: 0; padding-left: 1.2rem; color: var(--muted); }
+.starter__card li { margin-bottom: 0.4rem; }
+.starter__side p { color: var(--muted); font-size: 0.97rem; margin: 0 0 1rem; }
+.starter__side p strong { color: var(--ink); font-weight: 600; }
+.starter__price {
+  font-family: var(--mono); font-size: 0.9rem !important; letter-spacing: 0.06em;
+  color: var(--accent) !important; margin: 1.4rem 0 1rem !important;
+}
 
 /* ---------- Work ---------- */
 .work__grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; margin-top: 2.5rem; }
@@ -197,6 +213,11 @@ a:hover { color: var(--accent-ink); }
 .case h3 { margin-bottom: 0.5rem; }
 .case__impact { font-family: var(--mono); font-size: 0.75rem; color: var(--accent); white-space: nowrap; }
 .case p { color: var(--muted); font-size: 0.96rem; flex: 1; margin-bottom: 1.2rem; }
+.case--feature p { flex: none; margin-bottom: 0.9rem; }
+.case--feature p strong { color: var(--ink); font-weight: 600; }
+.case ul { color: var(--muted); font-size: 0.96rem; margin: 0 0 0.9rem; padding-left: 1.2rem; }
+.case li { margin-bottom: 0.3rem; }
+.case--feature .tags { margin-top: 0.4rem; }
 .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .tag {
   font-family: var(--mono); font-size: 0.72rem; color: var(--faint);
